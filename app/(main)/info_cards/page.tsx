@@ -24,8 +24,7 @@ const InfoPage = () => {
       {/* 介紹段落 */}
       <section className="mb-10 p-6 bg-red-50 border-l-4 border-red-500 rounded-lg shadow-md">
         <p className="text-lg text-gray-700 leading-relaxed">
-          除了專業技能之外，這裡提供了更多關於我的生活、興趣、溝通偏好，以及外部資源的連結。
-          透過這些資訊，您可以更全面地了解我的背景。
+          專業技能、證照、競賽等資訊。
         </p>
       </section>
 
