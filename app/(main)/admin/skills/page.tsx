@@ -11,7 +11,7 @@ import type { SkillItem } from '@/types/skill'; // <- 使用共用型別
 // --- 使用環境變數動態生成 API Base URL ---
 const HOST = process.env.NEXT_PUBLIC_HOST || 'localhost';
 const PORT = process.env.NEXT_PUBLIC_PORT || '8000';
-const API_BASE_URL = `${HOST}:${PORT}/api/v1/skills`;
+const API_BASE_URL = `${HOST}:${PORT}/api/v1/skills/`;
 
 
 const SkillAdminPage = () => {

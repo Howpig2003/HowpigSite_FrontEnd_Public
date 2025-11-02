@@ -28,7 +28,7 @@ type SkillFormProps = {
 // --- 環境變數配置 (最佳實踐) ---
 const HOST = process.env.NEXT_PUBLIC_HOST || 'localhost';
 const PORT = process.env.NEXT_PUBLIC_PORT || '8000';
-const API_BASE_URL = `${HOST}:${PORT}/api/v1/skills`;
+const API_BASE_URL = `${HOST}:${PORT}/api/v1/skills/`;
 
 
 const SkillForm: React.FC<SkillFormProps> = ({ initialData, onSuccess, onCancel }) => {
