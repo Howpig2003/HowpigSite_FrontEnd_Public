@@ -101,7 +101,7 @@ const ArticleForm: React.FC<ArticleFormProps> = ({ initialData, onSuccess, onCan
         setIsSubmitting(true);
         setFormError(null);
 
-        const url = isEditMode ? `${ARTICLE_API_BASE_URL}/${initialData!.id}/` : ARTICLE_API_BASE_URL;
+        const url = isEditMode ? `${ARTICLE_API_BASE_URL}/${initialData!.id}` : `${ARTICLE_API_BASE_URL}/`;
         const method = isEditMode ? 'PUT' : 'POST'; 
         
         // 準備 Payload (忽略 author_ids, 假設後端從 JWT 取得)
