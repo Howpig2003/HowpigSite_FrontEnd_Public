@@ -4,19 +4,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import ArticleForm from "@/components/admin/ArticleForm"; 
 import ArticleList from "@/components/admin/ArticleList"; 
-
-// --- 類型定義 ---
-type Option = { id: number; name: string; };
-
-type ArticleItem = {
-  id: number;
-  title: string;
-  content: string;
-  view_count: number;
-  tags: Option[];
-  skills: Option[]; 
-};
-
+import type { ArticleItem } from '@/types/article'; // <- 使用共用型別
 
 const ArticleAdminPage = () => {
     // 狀態管理

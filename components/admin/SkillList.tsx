@@ -1,14 +1,7 @@
 // components/admin/SkillList.tsx
 
 import React from 'react';
-
-// --- Type Definition ---
-type SkillItem = {
- id: number;
- name: string;
- description: string | null;
- category_name: string | null; // 假設您之後會從 API 取得分類名稱
-};
+import type { SkillItem } from '@/types/skill'; // <- 使用共用型別
 
 type SkillListProps = {
   skills: SkillItem[];

@@ -6,12 +6,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import SkillForm from "@/components/admin/SkillForm"; 
 import SkillList from "@/components/admin/SkillList"; // 引入新的列表元件
 
-// --- 修正後的類型定義 ---
-type SkillItem = {
-  id: number;
-  name: string;
-  description: string | null; // 修正: 允許 null
-};
+import type { SkillItem } from '@/types/skill'; // <- 使用共用型別
 
 // --- 使用環境變數動態生成 API Base URL ---
 const HOST = process.env.NEXT_PUBLIC_HOST || 'localhost';

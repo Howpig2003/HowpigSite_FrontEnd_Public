@@ -1,18 +1,9 @@
 // components/admin/ArticleList.tsx
 
 import React from 'react';
+import type { ArticleItem } from '@/types/article'; // <- 使用共用型別
 
-// --- 類型定義 (保持不變) ---
-type Option = { id: number; name: string; };
-
-type ArticleItem = {
- id: number;
- title: string;
- view_count: number;
- tags: Option[];
- skills: Option[];
-};
-
+// 新增或還原 ArticleListProps 型別
 type ArticleListProps = {
   articles: ArticleItem[];
   isListLoading: boolean;

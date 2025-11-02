@@ -1,17 +1,9 @@
 // components/skills/skills.tsx
 
-'use client'; // 必須標記為客戶端元件，因為使用了 useEffect 和 useState
+'use client'; 
 
 import React, { useEffect, useState, useCallback } from 'react';
-
-// --- 類型定義 (基於您的設計和後端安全考量) ---
-type SkillItem = {
-  id: number;
-  name: string;
-  description: string | null; // 允許 null (Description 欄位在後端 Schema 中是可選的)
-  category_name: string | null; // 這是您用於分組的核心欄位
-};
-
+import type { SkillItem } from '@/types/skill'; // <- 使用共用型別
 
 const Skill: React.FC = () => {
     const [skills, setSkills] = useState<SkillItem[]>([]);
