@@ -63,7 +63,7 @@ const SkillAdminPage = () => {
     setError(null);
 
     try {
-      const response = await fetch(`${API_BASE_URL}/${id}/`, {
+      const response = await fetch(`${API_BASE_URL}/${id}`, {
         method: 'DELETE',
         credentials: 'include', 
       });

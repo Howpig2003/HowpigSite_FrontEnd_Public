@@ -64,7 +64,7 @@ const TagAdminPage: React.FC = () => {
             let response: Response;
             if (isEditing) {
                 // 更新 (PUT)
-                response = await fetch(`${API_URL}/${isEditing}/`, {
+                response = await fetch(`${API_URL}/${isEditing}`, {
                     method: 'PUT',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify(payload),
@@ -118,7 +118,7 @@ const TagAdminPage: React.FC = () => {
 
         setIsDeleting(id);
         try {
-            const response = await fetch(`${API_URL}/${id}/`, {
+            const response = await fetch(`${API_URL}/${id}`, {
                 method: 'DELETE',
                 credentials: 'include', // 傳送 Cookie 進行認證
             });
