@@ -33,9 +33,9 @@ type ArticleFormProps = {
 // --- API 配置 ---
 const HOST = process.env.NEXT_PUBLIC_HOST || 'localhost';
 const PORT = process.env.NEXT_PUBLIC_PORT || '8000';
-const ARTICLE_API_BASE_URL = `${HOST}:${PORT}/api/v1/articles`;
-const SKILLS_API_URL = `${HOST}:${PORT}/api/v1/skills`;
-const TAGS_API_URL = `${HOST}:${PORT}/api/v1/tags`;
+const ARTICLE_API_BASE_URL = `${HOST}:${PORT}/api/v1/articles/`;
+const SKILLS_API_URL = `${HOST}:${PORT}/api/v1/skills/`;
+const TAGS_API_URL = `${HOST}:${PORT}/api/v1/tags/`;
 
 
 const ArticleForm: React.FC<ArticleFormProps> = ({ initialData, onSuccess, onCancel }) => {

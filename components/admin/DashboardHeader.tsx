@@ -50,7 +50,7 @@ const DashboardHeader: React.FC = () => {
  const handleLogout = async () => {
   if (!window.confirm("確定要登出管理系統嗎？")) return;
   
-  const API_URL = `${process.env.NEXT_PUBLIC_HOST}:${process.env.NEXT_PUBLIC_PORT}/api/v1/auth/logout`;
+  const API_URL = `${process.env.NEXT_PUBLIC_HOST}:${process.env.NEXT_PUBLIC_PORT}/api/v1/auth/logout/`;
 
   try {
    const response = await fetch(`${API_URL}`, { // 修正為 http://

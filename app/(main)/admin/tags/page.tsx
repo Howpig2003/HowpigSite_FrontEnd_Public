@@ -28,7 +28,7 @@ const TagAdminPage: React.FC = () => {
     const [isDeleting, setIsDeleting] = useState<number | null>(null);
 
     // API 基礎 URL (假設您的 Next.js 環境變數已設置)
-    const API_URL = `${process.env.NEXT_PUBLIC_HOST}:${process.env.NEXT_PUBLIC_PORT}/api/v1/tags`;
+    const API_URL = `${process.env.NEXT_PUBLIC_HOST}:${process.env.NEXT_PUBLIC_PORT}/api/v1/tags/`;
 
     // 獲取所有標籤列表
     const fetchTags = useCallback(async () => {

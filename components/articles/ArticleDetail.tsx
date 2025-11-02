@@ -21,7 +21,7 @@ type ArticleItem = {
 // --- API 配置 ---
 const HOST = process.env.NEXT_PUBLIC_HOST || 'localhost';
 const PORT = process.env.NEXT_PUBLIC_PORT || '8000';
-const API_BASE_URL = `${HOST}:${PORT}/api/v1/articles`; 
+const API_BASE_URL = `${HOST}:${PORT}/api/v1/articles/`; 
 
 
 interface ArticleDetailProps {
