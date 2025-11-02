@@ -63,7 +63,7 @@ const SkillForm: React.FC<SkillFormProps> = ({ initialData, onSuccess, onCancel 
     setIsLoading(true);
     setError(null);
 
-    const url = isEditMode ? `${API_BASE_URL}/${initialData!.id}/` : API_BASE_URL;
+    const url = isEditMode ? `${API_BASE_URL}/${initialData!.id}` : API_BASE_URL;
     const method = isEditMode ? 'PUT' : 'POST'; 
     
     // 安全與優化: 準備 Payload
