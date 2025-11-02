@@ -12,7 +12,7 @@ const Skill: React.FC = () => {
 
     // API 基礎 URL (假設您的環境變數已設置)
     // 公開頁面不需要 credentials: 'include'
-    const API_URL = `${process.env.NEXT_PUBLIC_HOST}:${process.env.NEXT_PUBLIC_PORT}/api/v1/skills`;
+    const API_URL = `${process.env.NEXT_PUBLIC_HOST}:${process.env.NEXT_PUBLIC_PORT}/api/v1/skills/`;
 
 
     // 數據獲取函數
