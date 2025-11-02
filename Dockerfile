@@ -1,7 +1,7 @@
 # === Stage 1: Builder ===
 # 使用
 # 使用特定版本的 Node.js Alpine 映像檔作為基礎
-FROM node:18-alpine AS builder
+FROM node:20.9.0-alpine AS builder
 WORKDIR /app
 
 # 必要的系統套件（有些 native 套件在建置時需要）
@@ -18,7 +18,7 @@ RUN npm run build
 
 # === Stage 2: Runner ===
 # 從一個乾淨、最小的 Alpine 映像檔開始
-FROM node:18-alpine AS runner
+FROM node:20.9.0-alpine AS runner
 WORKDIR /app
 
 # 生產環境變數
