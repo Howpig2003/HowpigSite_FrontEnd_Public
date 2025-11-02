@@ -6,7 +6,7 @@ import React, { useState } from 'react';
 import { useRouter } from 'next/navigation'; // 用於頁面跳轉
 
 // 假設您的 API 接口在這裡
-const LOGIN_API_URL = `${process.env.NEXT_PUBLIC_HOST}:${process.env.NEXT_PUBLIC_PORT}/api/v1/auth/login`;
+const LOGIN_API_URL = `${process.env.NEXT_PUBLIC_HOST}:${process.env.NEXT_PUBLIC_PORT}/api/v1/auth/login/`;
 
 const LoginForm = () => {
   const [username, setUsername] = useState('');

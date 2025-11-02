@@ -8,7 +8,7 @@ import { useRouter } from 'next/navigation'; // 用於頁面跳轉
 // 假設您的 API 接口在這裡
 const HOST = process.env.NEXT_PUBLIC_HOST || 'localhost';
 const PORT = process.env.NEXT_PUBLIC_PORT || '8000';
-const LOGIN_API_URL = `${HOST}:${PORT}/api/v1/login`;
+const LOGIN_API_URL = `${HOST}:${PORT}/api/v1/login/`;
 
 const LoginForm = () => {
   const [username, setUsername] = useState('');
