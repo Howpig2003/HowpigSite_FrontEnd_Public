@@ -28,7 +28,7 @@ const TagAdminPage: React.FC = () => {
     const [isDeleting, setIsDeleting] = useState<number | null>(null);
 
     // API 基礎 URL (假設您的 Next.js 環境變數已設置)
-    const API_URL = `${process.env.NEXT_PUBLIC_HOST}:${process.env.NEXT_PUBLIC_PORT}/api/v1/tags/`;
+    const API_URL = `${process.env.NEXT_PUBLIC_HOST}:${process.env.NEXT_PUBLIC_PORT}/api/v1/tags`;
 
     // 獲取所有標籤列表
     const fetchTags = useCallback(async () => {
@@ -64,7 +64,7 @@ const TagAdminPage: React.FC = () => {
             let response: Response;
             if (isEditing) {
                 // 更新 (PUT)
-                response = await fetch(`${API_URL}/${isEditing}`, {
+                response = await fetch(`${API_URL}/${isEditing}/`, {
                     method: 'PUT',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify(payload),
@@ -118,7 +118,7 @@ const TagAdminPage: React.FC = () => {
 
         setIsDeleting(id);
         try {
-            const response = await fetch(`${API_URL}/${id}`, {
+            const response = await fetch(`${API_URL}/${id}/`, {
                 method: 'DELETE',
                 credentials: 'include', // 傳送 Cookie 進行認證
             });

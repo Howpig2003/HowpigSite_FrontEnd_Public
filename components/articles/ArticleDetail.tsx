@@ -21,7 +21,7 @@ type ArticleItem = {
 // --- API 配置 ---
 const HOST = process.env.NEXT_PUBLIC_HOST || 'localhost';
 const PORT = process.env.NEXT_PUBLIC_PORT || '8000';
-const API_BASE_URL = `${HOST}:${PORT}/api/v1/articles/`; 
+const API_BASE_URL = `${HOST}:${PORT}/api/v1/articles`; 
 
 
 interface ArticleDetailProps {
@@ -47,7 +47,7 @@ const ArticleDetail: React.FC<ArticleDetailProps> = ({ articleSlug }) => {
       // 關鍵修正：使用 slug 進行查詢，假設後端路由為 /api/v1/articles/by-slug/{slug}
             // 由於您的 OpenAPI 文件只顯示了 /articles/{id}，
             // 這裡為了讓元件能運作，我們假設後端是 /articles/{slug} 且能識別 slug
-      const response = await fetch(`${API_BASE_URL}/${slug}`, { method: 'GET' }); 
+      const response = await fetch(`${API_BASE_URL}/${slug}/`, { method: 'GET' }); 
 
       if (response.status === 404) {
         setError("文章未找到 (404)。請檢查連結是否正確。");

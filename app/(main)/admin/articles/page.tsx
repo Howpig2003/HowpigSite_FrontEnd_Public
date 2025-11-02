@@ -19,7 +19,7 @@ const ArticleAdminPage = () => {
     // API 配置
     const HOST = process.env.NEXT_PUBLIC_HOST || 'localhost';
     const PORT = process.env.NEXT_PUBLIC_PORT || '8000';
-    const API_BASE_URL = `${HOST}:${PORT}/api/v1/articles/`;
+    const API_BASE_URL = `${HOST}:${PORT}/api/v1/articles`;
 
 
   // --- 函數 1: 讀取所有文章 (Read - 實際 Fetch) ---
@@ -27,7 +27,7 @@ const ArticleAdminPage = () => {
     setIsListLoading(true);
     setError(null);
     try {
-      const response = await fetch(API_BASE_URL, {
+      const response = await fetch(`${API_BASE_URL}/`, {
         method: 'GET',
         credentials: 'include', // 確保發送 Cookie
       });
@@ -61,7 +61,7 @@ const ArticleAdminPage = () => {
     setError(null); 
 
     try {
-      const response = await fetch(`${API_BASE_URL}/${id}`, {
+      const response = await fetch(`${API_BASE_URL}/${id}/`, {
         method: 'DELETE',
         credentials: 'include', 
       });

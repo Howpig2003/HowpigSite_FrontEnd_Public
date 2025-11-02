@@ -11,7 +11,7 @@ import type { SkillItem } from '@/types/skill'; // <- 使用共用型別
 // --- 使用環境變數動態生成 API Base URL ---
 const HOST = process.env.NEXT_PUBLIC_HOST || 'localhost';
 const PORT = process.env.NEXT_PUBLIC_PORT || '8000';
-const API_BASE_URL = `${HOST}:${PORT}/api/v1/skills/`;
+const API_BASE_URL = `${HOST}:${PORT}/api/v1/skills`;
 
 
 const SkillAdminPage = () => {
@@ -28,7 +28,7 @@ const SkillAdminPage = () => {
     setIsListLoading(true);
     setError(null);
     try {
-      const response = await fetch(API_BASE_URL, {
+      const response = await fetch(`${API_BASE_URL}/`, {
         method: 'GET',
         credentials: 'include', 
       });
@@ -63,7 +63,7 @@ const SkillAdminPage = () => {
     setError(null);
 
     try {
-      const response = await fetch(`${API_BASE_URL}/${id}`, {
+      const response = await fetch(`${API_BASE_URL}/${id}/`, {
         method: 'DELETE',
         credentials: 'include', 
       });

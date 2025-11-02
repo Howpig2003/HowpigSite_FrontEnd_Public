@@ -40,7 +40,7 @@ type InfoCardFormProps = {
 // --- API 配置 ---
 const HOST = process.env.NEXT_PUBLIC_HOST || 'localhost';
 const PORT = process.env.NEXT_PUBLIC_PORT || '8000';
-const API_BASE_URL = `${HOST}:${PORT}/api/v1/info-cards/`;
+const API_BASE_URL = `${HOST}:${PORT}/api/v1/info-cards`;
 const SKILLS_API_URL = `${HOST}:${PORT}/api/v1/skills/`;
 
 
@@ -110,7 +110,7 @@ const InfoCardForm: React.FC<InfoCardFormProps> = ({ initialData, onSuccess, onC
     setIsSubmitting(true);
     setFormError(null);
 
-    const url = isEditMode ? `${API_BASE_URL}/${initialData!.id}` : API_BASE_URL;
+    const url = isEditMode ? `${API_BASE_URL}/${initialData!.id}/` : API_BASE_URL;
     const method = isEditMode ? 'PUT' : 'POST'; 
     
     // 優化 Payload: 將空字串轉換為 null (特別是 link 欄位)
