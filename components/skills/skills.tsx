@@ -49,7 +49,7 @@ const Skill: React.FC = () => {
     if (isLoading) {
         return (
             <div className="text-center py-20 text-xl font-semibold text-indigo-500">
-                🚀 技能樹加載中...
+                技能樹加載中...
             </div>
         );
     }
