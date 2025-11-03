@@ -105,7 +105,7 @@ const Skill: React.FC = () => {
                             </div>
                             
                             {/* 內容：技能描述 */}
-                            <p className="break-words text-base text-gray-700 leading-relaxed flex-grow">
+                            <p className="whitespace-pre-wrap break-words text-base text-gray-700 leading-relaxed flex-grow">
                                 {skill.description || '（無詳細描述）'}
                             </p>
 

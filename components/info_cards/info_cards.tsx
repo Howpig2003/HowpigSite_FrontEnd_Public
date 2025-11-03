@@ -158,7 +158,7 @@ const OtherInfo: React.FC = () => {
 
                 {/* 內容區 (使用 description 欄位) */}
                 <div className="mt-4 text-gray-700 flex-grow">
-                  <p className="leading-relaxed break-words">{item.description}</p>
+                  <p className="whitespace-pre-wrap leading-relaxed break-words">{item.description}</p>
                 </div>
               </div>
             );
