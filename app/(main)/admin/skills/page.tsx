@@ -106,9 +106,9 @@ const SkillAdminPage = () => {
   return (
     <div className="py-10 max-w-6xl mx-auto px-4">
       <h1 className="text-4xl font-black text-gray-900 mb-8">技能管理介面</h1>
-      <p className="mb-6 p-3 bg-blue-100 border-l-4 border-blue-500 text-blue-800">
+      {/* <p className="mb-6 p-3 bg-blue-100 border-l-4 border-blue-500 text-blue-800">
         狀態： 數據來自真實 API 請求。所有操作 (新增/編輯/刪除) 都將發送到後端。請確保您已登入並擁有權限。
-      </p>
+      </p> */}
 
       {/* 新增/編輯按鈕區塊 */}
       <div className="mb-8 flex justify-end">
